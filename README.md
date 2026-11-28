@@ -2,7 +2,6 @@
 
 Modern web application for discovering, creating, and managing events and ticket bookings, built with **Next.js**, **React**, **TypeScript**, and **Tailwind CSS**.
 
-- **Live Demo**: [event-management-frontend-beige.vercel.app](https://event-management-frontend-beige.vercel.app/)
 - **Backend Repository**: [EventHub-Api](https://github.com/AmrEmirate/EventHub-Api)
 
 ## Key Features
